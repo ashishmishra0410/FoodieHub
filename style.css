@@ -1091,6 +1091,17 @@
 
 }
 @media (max-width:768px){
+
+    .browse-header{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .see-all{
+        align-self: flex-end;
+    }
+  
   .why-grid{
     grid-template-columns:1fr;
 }
