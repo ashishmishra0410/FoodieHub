@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodieHub — Delicious Food Delivered</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/..." rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+  <nav>
+    <a href="#" class="nav-logo">
+      <div class="nav-logo-icon">
+    <i class="fa-solid fa-utensils"></i>
+</div>
+      <span class="nav-logo-text">FoodieHub</span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#">Delivery</a></li>
+      <li><a href="#">Dining Out</a></li>
+      <li><a href="#">Nightlife</a></li>
+    </ul>
+
+    <div class="nav-cta">
+      <a href="#" class="btn-outline">Log in</a>
+      <a href="#" class="btn-primary">Sign up</a>
+    </div>
+  </nav>
+  <section class="hero">
+    <div class="hero-deco">🍕</div>
+    <div class="hero-deco">🍜</div>
+    <div class="hero-deco">🌮</div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span>🔥</span> Trending in New Delhi
+      </div>
+
+      <h1 class="hero-title">
+        Order food you <span>love</span>,<br>delivered fast
+      </h1>
+
+      <p class="hero-sub">
+        Discover restaurants, cafés, and cloud kitchens near you.<br>
+        Great food, every time.
+      </p>
+
+      <div class="search-wrapper">
+        <div class="search-location">
+          <span class="search-location-icon">📍</span>
+          <div>
+            <div class="search-location-text">New Delhi</div>
+            <div class="search-location-sub">Connaught Place</div>
+          </div>
+        </div>
+
+        <div class="search-input-wrap">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+          </svg>
+          <input class="search-input" type="text" placeholder="Search for restaurants, cuisines…" />
+        </div>
+
+        <button class="search-btn">Find Food</button>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-num">2.4K+</div>
+          <div class="hero-stat-label">Restaurants</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">30 min</div>
+          <div class="hero-stat-label">Avg Delivery</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">1M+</div>
+          <div class="hero-stat-label">Happy Orders</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="quick-access">
+    <a href="#" class="quick-chip highlight">🔥 Trending</a>
+    <a href="#" class="quick-chip">⚡ Express Delivery</a>
+    <a href="#" class="quick-chip">🆕 Newly Opened</a>
+    <a href="#" class="quick-chip">💸 Under ₹200</a>
+    <a href="#" class="quick-chip">⭐ Top Rated</a>
+    <a href="#" class="quick-chip">🌱 Pure Veg</a>
+    <a href="#" class="quick-chip">🎉 Offers</a>
+    <a href="#" class="quick-chip">🍽️ Buffet</a>
+  </div>
+  <section class="categories-bg">
+    <div class="section-header">
+      <div>
+        <div class="section-tag">Browse</div>
+        <h2 class="section-title">What are you craving?</h2>
+      </div>
+      <a href="#" class="section-link">See all →</a>
+    </div>
+    <div class="categories-grid">
+
+    <a href="#" class="category-card fade-up delay-1">
+        <img src="images/pizza.png" alt="Pizza" class="category-image">
+        <span class="category-name">Pizza</span>
+    </a>
+
+    <a href="#" class="category-card fade-up delay-2">
+        <img src="images/burger.png" alt="Burger" class="category-image">
+        <span class="category-name">Burger</span>
+    </a>
+
+    <a href="#" class="category-card fade-up delay-3">
+        <img src="images/noodles.png" alt="Noodles" class="category-image">
+        <span class="category-name">Noodles</span>
+    </a>
+
+    <a href="#" class="category-card fade-up delay-4">
+        <img src="images/indian.png" alt="Indian" class="category-image">
+        <span class="category-name">Indian</span>
+    </a>
+
+    <a href="#" class="category-card fade-up delay-5">
+        <img src="images/chicken.png" alt="Chicken" class="category-image">
+        <span class="category-name">Chicken</span>
+    </a>
+
+    <a href="#" class="category-card fade-up delay-6">
+        <img src="images/dessert.png" alt="Dessert" class="category-image">
+        <span class="category-name">Dessert</span>
+    </a>
+
+    <a href="#" class="category-card fade-up delay-7">
+        <img src="images/drinks.png" alt="Drinks" class="category-image">
+        <span class="category-name">Drinks</span>
+    </a>
+
+    <a href="#" class="category-card fade-up delay-8">
+        <img src="images/cafe.png" alt="Cafe" class="category-image">
+        <span class="category-name">Cafe</span>
+    </a>
+
+    <a href="#" class="category-card fade-up delay-9">
+        <img src="images/healthy.png" alt="Healthy Food" class="category-image">
+        <span class="category-name">Healthy</span>
+    </a>
+
+    <a href="#" class="category-card fade-up delay-10">
+        <img src="images/mexican.png" alt="Mexican" class="category-image">
+        <span class="category-name">Mexican</span>
+    </a>
+
+    <a href="#" class="category-card fade-up delay-11">
+        <img src="images/sushi.png" alt="Sushi" class="category-image">
+        <span class="category-name">Sushi</span>
+    </a>
+
+    <a href="#" class="category-card fade-up delay-12">
+        <img src="images/wraps.png" alt="Wraps" class="category-image">
+        <span class="category-name">Wraps</span>
+    </a>
+
+     </div>
+    </div>
+  </section>
+
+ 
+  <div class="offers-section">
+    <div class="offers-inner">
+      <div class="offers-text">
+        <div class="offers-tag">Limited Time</div>
+        <div class="offers-title">Save big on<br>your next order</div>
+        <div class="offers-sub">Use a code at checkout</div>
+      </div>
+      <div class="offers-cards">
+        <div class="offer-pill">
+          <div class="offer-pill-code">WELCOME50</div>
+          <div class="offer-pill-desc">50% off on first order</div>
+        </div>
+        <div class="offer-pill">
+          <div class="offer-pill-code">FREESHIP</div>
+          <div class="offer-pill-desc">Free delivery, no minimum</div>
+        </div>
+        <div class="offer-pill">
+          <div class="offer-pill-code">SAVE100</div>
+          <div class="offer-pill-desc">₹100 off above ₹399</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="restaurants-bg">
+    <div class="section-header">
+      <div>
+        <div class="section-tag">Popular Near You</div>
+        <h2 class="section-title">Top restaurants this week</h2>
+      </div>
+      <a href="#" class="section-link">See all →</a>
+    </div>
+
+   
+    <div class="filter-tabs">
+      <button class="filter-tab active">All</button>
+      <button class="filter-tab">🚀 Fast Delivery</button>
+      <button class="filter-tab">💰 Budget Friendly</button>
+      <button class="filter-tab">⭐ Top Rated</button>
+      <button class="filter-tab">🌱 Pure Veg</button>
+      <button class="filter-tab">🎁 Offers</button>
+    </div>
+
+    <div class="restaurants-grid">
+
+   
+      <a href="#" class="restaurant-card fade-up">
+        <div class="restaurant-img-wrap">
+          <div class="restaurant-img">
+    <img src="images/pizz.png" alt="Pizza" class="restaurant-image">
+</div>
+          <div class="restaurant-badge">🟢 Open Now</div>
+          <div class="restaurant-offer"><span>50% OFF</span> up to ₹100</div>
+          <div class="restaurant-save">
+            <svg width="14" height="14" fill="none" stroke="#E23744" stroke-width="2.5" viewBox="0 0 24 24">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+        </div>
+        <div class="restaurant-body">
+          <div class="restaurant-top">
+            <div class="restaurant-name">Urban Slice</div>
+            <div class="restaurant-rating">★ 4.5 (2.3k)</div>
+          </div>
+          <div class="restaurant-cuisine">Italian, Pizza, Pasta</div>
+          <div class="restaurant-meta">
+            <span class="restaurant-meta-item">🕒 25–35 min</span>
+            <span class="meta-dot"></span>
+            <span class="restaurant-meta-item">🛵 Free delivery</span>
+            <span class="meta-dot"></span>
+            <span class="restaurant-meta-item">₹600 for two</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="restaurant-card fade-up delay-2">
+        <div class="restaurant-img-wrap">
+          <div class="restaurant-img">
+    <img src="images/mcd.png" alt="Burger" class="restaurant-image">
+</div>
+          <div class="restaurant-badge">⚡ 20 min</div>
+          <div class="restaurant-offer"><span>FLAT ₹150</span> off above ₹599</div>
+          <div class="restaurant-save">
+            <svg width="14" height="14" fill="none" stroke="#E23744" stroke-width="2.5" viewBox="0 0 24 24">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+        </div>
+        <div class="restaurant-body">
+          <div class="restaurant-top">
+            <div class="restaurant-name">Burger Junction</div>
+            <div class="restaurant-rating">★ 4.3 (590)</div>
+          </div>
+          <div class="restaurant-cuisine">American, Burgers, Shakes</div>
+          <div class="restaurant-meta">
+            <span class="restaurant-meta-item">🕒 20–30 min</span>
+            <span class="meta-dot"></span>
+            <span class="restaurant-meta-item">🛵 ₹30 delivery</span>
+            <span class="meta-dot"></span>
+            <span class="restaurant-meta-item">₹350 for two</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="restaurant-card fade-up delay-3">
+        <div class="restaurant-img-wrap">
+          <div class="restaurant-img-wrap">
+    <div class="restaurant-img">
+        <img src="images/health.png" alt="Green Bowl" class="restaurant-image">
+    </div>
+</div>
+          <div class="restaurant-badge">🌱 Pure Veg</div>
+          <div class="restaurant-save">
+            <svg width="14" height="14" fill="none" stroke="#E23744" stroke-width="2.5" viewBox="0 0 24 24">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+        </div>
+        <div class="restaurant-body">
+          <div class="restaurant-top">
+            <div class="restaurant-name">Green Bowl</div>
+            <div class="restaurant-rating">★ 4.7 (1.5k)</div>
+          </div>
+          <div class="restaurant-cuisine">Healthy, Salads, Bowls</div>
+          <div class="restaurant-meta">
+            <span class="restaurant-meta-item">🕒 30–40 min</span>
+            <span class="meta-dot"></span>
+            <span class="restaurant-meta-item">🛵 Free delivery</span>
+            <span class="meta-dot"></span>
+            <span class="restaurant-meta-item">₹450 for two</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="restaurant-card fade-up delay-1">
+        <div class="restaurant-img-wrap">
+          <div class="restaurant-img">
+    <img src="images/nir.png" alt="Spice Garden" class="restaurant-image">
+</div>
+          <div class="restaurant-badge">🏆 Top Rated</div>
+          <div class="restaurant-offer"><span>30% OFF</span> on orders above ₹300</div>
+          <div class="restaurant-save">
+            <svg width="14" height="14" fill="none" stroke="#E23744" stroke-width="2.5" viewBox="0 0 24 24">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+        </div>
+        <div class="restaurant-body">
+          <div class="restaurant-top">
+            <div class="restaurant-name">Spice Garden</div>
+            <div class="restaurant-rating">★ 4.8 (3k)</div>
+          </div>
+          <div class="restaurant-cuisine">North Indian, Mughlai, Biryani</div>
+          <div class="restaurant-meta">
+            <span class="restaurant-meta-item">🕒 35–45 min</span>
+            <span class="meta-dot"></span>
+            <span class="restaurant-meta-item">🛵 ₹50 delivery</span>
+            <span class="meta-dot"></span>
+            <span class="restaurant-meta-item">₹600 for two</span>
+          </div>
+        </div>
+      </a>
+      <a href="#" class="restaurant-card fade-up delay-2">
+        <div class="restaurant-img-wrap">
+          <div class="restaurant-img">
+    <img src="images/sushir.png" alt="Tokyo Table" class="restaurant-image">
+</div>
+          <div class="restaurant-badge">🆕 New</div>
+          <div class="restaurant-save">
+            <svg width="14" height="14" fill="none" stroke="#E23744" stroke-width="2.5" viewBox="0 0 24 24">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+        </div>
+        <div class="restaurant-body">
+          <div class="restaurant-top">
+            <div class="restaurant-name">Tokyo Table</div>
+            <div class="restaurant-rating">★ 4.4 (230)</div>
+          </div>
+          <div class="restaurant-cuisine">Japanese, Sushi, Ramen</div>
+          <div class="restaurant-meta">
+            <span class="restaurant-meta-item">🕒 40–50 min</span>
+            <span class="meta-dot"></span>
+            <span class="restaurant-meta-item">🛵 ₹40 delivery</span>
+            <span class="meta-dot"></span>
+            <span class="restaurant-meta-item">₹800 for two</span>
+          </div>
+        </div>
+      </a>
+      <a href="#" class="restaurant-card fade-up delay-3">
+        <div class="restaurant-img-wrap">
+          <div class="restaurant-img">
+    <img src="images/drinks.png" alt="Fizz & Fusion" class="restaurant-image">
+</div>
+          <div class="restaurant-badge">🔥 Trending</div>
+          <div class="restaurant-offer"><span>BUY 1 GET 1</span></div>
+          <div class="restaurant-save">
+            <svg width="14" height="14" fill="none" stroke="#E23744" stroke-width="2.5" viewBox="0 0 24 24">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+        </div>
+        <div class="restaurant-body">
+          <div class="restaurant-top">
+            <div class="restaurant-name">Fizz & Fusion</div>
+            <div class="restaurant-rating">★ 4.2 (4k)</div>
+          </div>
+          <div class="restaurant-cuisine">Café, Coffee, Snacks</div>
+          <div class="restaurant-meta">
+            <span class="restaurant-meta-item">🕒 15–25 min</span>
+            <span class="meta-dot"></span>
+            <span class="restaurant-meta-item">🛵 Free delivery</span>
+            <span class="meta-dot"></span>
+            <span class="restaurant-meta-item">₹600 for two</span>
+          <button class="order-btn">
+    Order Now
+</button>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </section>
+  <section class="collections-bg">
+    <div class="section-header">
+      <div>
+        <div class="section-tag">Curated For You</div>
+        <h2 class="section-title">Collections to explore</h2>
+      </div>
+      <a href="#" class="section-link">See all →</a>
+    </div>
+
+    <div class="collections-grid">
+      <a href="#" class="collection-card fade-up delay-1">
+        <div class="coll-bg coll-1"><img src="images/late-night.png" alt="Late Night Bites" class="collection-image"></div>
+        <div class="coll-info">
+          <div class="coll-name">Late Night Bites</div>
+          <div class="coll-count">38 restaurants</div>
+        </div>
+      </a>
+      <a href="#" class="collection-card fade-up delay-2">
+        <div class="coll-bg coll-2"><img src="images/date-night.png" alt="Perfect for Dates" class="collection-image"></div>
+        <div class="coll-info">
+          <div class="coll-name">Perfect for Dates</div>
+          <div class="coll-count">52 restaurants</div>
+        </div>
+      </a>
+      <a href="#" class="collection-card fade-up delay-3">
+        <div class="coll-bg coll-3"><img src="images/breakfast.png" alt="Morning Breakfast" class="collection-image"></div>
+        <div class="coll-info">
+          <div class="coll-name">Morning Breakfast</div>
+          <div class="coll-count">24 restaurants</div>
+        </div>
+      </a>
+      <a href="#" class="collection-card fade-up delay-4">
+        <div class="coll-bg coll-4"><img src="images/healthy1.png" alt="Healthy Picks" class="collection-image"></div>
+        <div class="coll-info">
+          <div class="coll-name">Healthy Picks</div>
+          <div class="coll-count">41 restaurants</div>
+        </div>
+      </a>
+      <a href="#" class="collection-card fade-up delay-5">
+        <div class="coll-bg coll-5"><img src="images/party.png" alt="Celebrate & Party" class="collection-image"></div>
+        <div class="coll-info">
+          <div class="coll-name">Celebrate & Party</div>
+          <div class="coll-count">19 restaurants</div>
+        </div>
+      </a>
+      <a href="#" class="collection-card fade-up delay-6">
+        <div class="coll-bg coll-6"><img src="images/budget.png" alt="Budget Meals" class="collection-image"></div>
+        <div class="coll-info">
+          <div class="coll-name">Budget Meals</div>
+          <div class="coll-count">66 restaurants</div>
+        </div>
+      </a>
+    </div>
+  </section>
+  <section class="why-us section">
+
+    <div class="container">
+
+        <div class="section-head center">
+            <span class="section-kicker">WHY CHOOSE US</span>
+            <h2 class="section-title">Why FoodieHub?</h2>
+            <p class="section-subtitle">
+                Experience fast delivery, fresh meals, and secure ordering from your favourite restaurants.
+            </p>
+        </div>
+        <div class="why-grid">
+            <div class="why-card fade-up delay-1">
+                <div class="why-icon">🚀</div>
+                <h3>Fast Delivery</h3>
+                <p>Get your favourite meals delivered within 30 minutes from nearby restaurants.</p>
+            </div>
+            <div class="why-card fade-up delay-2">
+                <div class="why-icon">🥗</div>
+                <h3>Fresh Food</h3>
+                <p>Prepared using fresh ingredients and delivered hot to your doorstep.</p>
+            </div>
+            <div class="why-card fade-up delay-3">
+                <div class="why-icon">⭐</div>
+                <h3>Top Rated</h3>
+                <p>Choose from thousands of highly rated restaurants trusted by customers.</p>
+            </div>
+            <div class="why-card fade-up delay-4">
+                <div class="why-icon">💳</div>
+                <h3>Secure Payment</h3>
+                <p>Pay safely using cards, UPI or wallets with secure encrypted checkout.</p>
+            </div>
+        </div>
+    </div>
+</section>
+  <div class="location-banner">
+    <div class="loc-left">
+      <div class="loc-icon">📍</div>
+      <div>
+        <div class="loc-text-title">Get food delivered to your exact location</div>
+        <div class="loc-text-sub">Enable location access for more accurate delivery estimates and nearby restaurants</div>
+      </div>
+    </div>
+    <button class="loc-btn">Detect My Location</button>
+  </div>
+  <footer>
+    <div class="container">
+        <div class="footer-top">
+            <!-- Brand -->
+            <div>
+                <a href="#" class="footer-brand-logo">
+                    <div class="footer-brand-logo-icon">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+                    <span class="footer-brand-text">
+                        FoodieHub
+                    </span>
+                </a>
+                <p class="footer-desc">
+                    Delivering happiness, one meal at a time. Find the best food
+                    from restaurants near you and get it delivered to your doorstep.
+                </p>
+                <div class="footer-socials">
+                    <div class="footer-social">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </div>
+                    <div class="footer-social">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                    <div class="footer-social">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </div>
+                    <div class="footer-social">
+                        <i class="fa-brands fa-youtube"></i>
+                    </div>
+                </div>
+            </div>
+            <!-- Company -->
+            <div>
+                <div class="footer-col-title">
+                    Company
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Team</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Press Kit</a></li>
+                </ul>
+            </div> <!-- For You -->
+            <div>
+                <div class="footer-col-title">
+                    For You
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Refund Policy</a></li>
+                    <li><a href="#">Safety</a></li>
+                    <li><a href="#">Report Content</a></li>
+                </ul>
+            </div>
+            <!-- Partners -->
+            <div>
+                <div class="footer-col-title">
+                    Partners
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#">Add Your Restaurant</a></li>
+                    <li><a href="#">Deliver With Us</a></li>
+                    <li><a href="#">FoodieHub Business</a></li>
+                    <li><a href="#">Advertise</a></li>
+                    <li><a href="#">Help Centre</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-copy">
+                © 2025 FoodieHub Clone — Built for educational purposes.
+            </div>
+            <div class="footer-app-btns">
+                <a href="#" class="app-btn">
+                    <span class="app-btn-icon">
+                        <i class="fa-brands fa-apple"></i>
+                    </span>
+                    <div>
+                        <div class="app-btn-text-small">
+                            Download on the
+                        </div>
+                        <div class="app-btn-text-large">
+                            App Store
+                        </div>
+                    </div>
+                </a>
+                <a href="#" class="app-btn">
+                    <span class="app-btn-icon">
+                        <i class="fa-brands fa-google-play"></i>
+                    </span>
+                    <div>
+                        <div class="app-btn-text-small">
+                            Get it on
+                        </div>
+                        <div class="app-btn-text-large">
+                            Google Play
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+<button id="topBtn">
+    ↑
+</button>
+  <script src="script.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init();
+</script>
+</body>
+</html>
